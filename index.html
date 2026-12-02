@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="North Loop Roast Co. — small-batch coffee roasted in Minneapolis. Three roasts, subscriptions, and a brew guide.">
+<title>North Loop Roast Co. — Coffee, Roasted Small in Minneapolis</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <a class="brand" href="#top">North Loop Roast Co.</a>
+  <div class="nav-links">
+    <a href="#roasts">Roasts</a>
+    <a href="#subscribe">Subscribe</a>
+    <a href="#brew">Brew guide</a>
+    <a href="#story">Our story</a>
+    <a href="#visit">Visit</a>
+  </div>
+  <a class="nav-cta" href="#subscribe">Get coffee →</a>
+</nav>
+
+<header class="hero" id="top">
+  <p class="kicker">SMALL-BATCH ROASTERY · MINNEAPOLIS, MINNESOTA</p>
+  <h1>Coffee roasted<br>twelve kilos<br>at a time.</h1>
+  <p class="lede">We buy from four farms we have visited, roast in small batches
+  every Tuesday and Friday, and ship the same week. No warehouse, no
+  six-month-old beans — just coffee that was green last month and roasted
+  this week.</p>
+  <div class="hero-actions">
+    <a class="button" href="#roasts">Shop the roasts</a>
+    <a class="button ghost" href="#brew">How to brew it</a>
+  </div>
+  <p class="roast-of-month"><strong>Roast of the month:</strong> Yirgacheffe,
+  Ethiopia — apricot, bergamot, black tea. $19 a bag, while the lot lasts.</p>
+</header>
+
+<main>
+<section class="section" id="roasts" data-reveal>
+  <p class="num">01 · THE ROASTS</p>
+  <h2>Three coffees. That is the whole list.</h2>
+  <p class="intro">We keep the list short so every bag is fresh. Each coffee is
+  roasted light to medium — never dark enough to hide where it came from.</p>
+
+  <div class="filters" role="group" aria-label="Filter roasts by level">
+    <button type="button" data-filter="all" aria-pressed="true">All roasts</button>
+    <button type="button" data-filter="light" aria-pressed="false">Light</button>
+    <button type="button" data-filter="medium" aria-pressed="false">Medium</button>
+  </div>
+
+  <div class="cards">
+    <article class="card" data-level="light">
+      <p class="origin">YIRGACHEFFE · ETHIOPIA</p>
+      <h3>Apricot Light</h3>
+      <p class="notes">Tasting notes: apricot, bergamot, black tea.</p>
+      <p>Washed process, grown at 1,900–2,200 metres by the Adame Gorbota
+      cooperative. Bright and floral — best as a pour over or a long black.</p>
+      <p class="price">$19 <span>/ 12 oz bag</span></p>
+      <a class="button small" href="#subscribe">Add to a subscription</a>
+    </article>
+
+    <article class="card" data-level="medium">
+      <p class="origin">HUILA · COLOMBIA</p>
+      <h3>Red Honey Medium</h3>
+      <p class="notes">Tasting notes: red apple, panela sugar, cocoa nib.</p>
+      <p>Honey process, grown at 1,600–1,900 metres by smallholder farmers
+      around Pitalito. Sweet and round — the everyday cup, good any way you
+      brew it.</p>
+      <p class="price">$18 <span>/ 12 oz bag</span></p>
+      <a class="button small" href="#subscribe">Add to a subscription</a>
+    </article>
+
+    <article class="card" data-level="light">
+      <p class="origin">NYERI · KENYA</p>
+      <h3>Blackcurrant Light</h3>
+      <p class="notes">Tasting notes: blackcurrant, grapefruit, brown sugar.</p>
+      <p>Washed process, grown at 1,700–2,000 metres by the Othaya
+      cooperative. Bold and juicy — best as a pour over, where the acidity
+      has room to show.</p>
+      <p class="price">$20 <span>/ 12 oz bag</span></p>
+      <a class="button small" href="#subscribe">Add to a subscription</a>
+    </article>
+  </div>
+  <p class="fine">Every bag lists its roast date on the label. If a roast is
+  more than 14 days old, we take it off the shelf and brew it in the shop.</p>
+</section>
+
+<section class="section dark" id="subscribe" data-reveal>
+  <p class="num">02 · SUBSCRIBE</p>
+  <h2>Coffee that shows up before you run out.</h2>
+  <p class="intro">Pick a plan, pick your roast, and we ship on the roast day.
+  Pause or cancel any time — no lock-in, no emails begging you to stay.</p>
+
+  <div class="toggle" role="group" aria-label="Delivery frequency">
+    <button type="button" data-freq="weekly" aria-pressed="false">Every week</button>
+    <button type="button" data-freq="fortnightly" aria-pressed="true">Every 2 weeks</button>
+    <button type="button" data-freq="monthly" aria-pressed="false">Monthly</button>
+  </div>
+
+  <div class="cards plans">
+    <article class="card plan">
+      <h3>The Starter</h3>
+      <p class="price" data-weekly="$19" data-fortnightly="$19" data-monthly="$19">$19 <span>/ delivery</span></p>
+      <ul>
+        <li>1 bag (12 oz) per delivery</li>
+        <li>Your choice of roast</li>
+        <li>Free shipping in Minnesota</li>
+        <li>Brew guide with your first bag</li>
+      </ul>
+      <a class="button small" href="mailto:hello@northlooproast.example?subject=Starter%20subscription">Start with one bag</a>
+    </article>
+
+    <article class="card plan featured">
+      <p class="tag">MOST POPULAR</p>
+      <h3>The Household</h3>
+      <p class="price" data-weekly="$36" data-fortnightly="$36" data-monthly="$36">$36 <span>/ delivery</span></p>
+      <ul>
+        <li>2 bags (12 oz each) per delivery</li>
+        <li>Mix any two roasts</li>
+        <li>Free shipping anywhere in the US</li>
+        <li>First taste of new lots before they go on sale</li>
+      </ul>
+      <a class="button small" href="mailto:hello@northlooproast.example?subject=Household%20subscription">Start with two bags</a>
+    </article>
+
+    <article class="card plan">
+      <h3>The Café</h3>
+      <p class="price" data-weekly="$68" data-fortnightly="$68" data-monthly="$68">$68 <span>/ delivery</span></p>
+      <ul>
+        <li>4 bags (12 oz each) per delivery</li>
+        <li>Any mix, change it each time</li>
+        <li>Free shipping anywhere in the US</li>
+        <li>Wholesale pricing on 5 lb bags — ask us</li>
+      </ul>
+      <a class="button small" href="mailto:hello@northlooproast.example?subject=Cafe%20subscription">Start with four bags</a>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="brew" data-reveal>
+  <p class="num">03 · BREW GUIDE</p>
+  <h2>Good coffee is mostly a ratio.</h2>
+  <p class="intro">Use 1 gram of coffee for every 16 grams of water. That is
+  the whole secret. The calculator below does the maths for your mug.</p>
+
+  <div class="calculator">
+    <label for="cups">How many cups are you brewing?
+      <input type="number" id="cups" min="1" max="12" value="2">
+    </label>
+    <p class="result" id="brew-result" aria-live="polite">2 cups → 30 g coffee, 480 g water.</p>
+    <p class="fine">One cup is about 240 g of water. Grind medium for a pour
+    over, coarse for a French press, fine for an AeroPress.</p>
+  </div>
+
+  <div class="cards methods">
+    <article class="card">
+      <h3>Pour over</h3>
+      <p>Medium grind. Bloom with twice the coffee's weight in water for 45
+      seconds, then pour in slow circles until you hit your target weight.
+      Total time: about 3 minutes.</p>
+    </article>
+    <article class="card">
+      <h3>French press</h3>
+      <p>Coarse grind. Add all the water at once, stir once, wait 4 minutes,
+      press slowly. The cup is fuller and heavier — good for the Red Honey.</p>
+    </article>
+    <article class="card">
+      <h3>AeroPress</h3>
+      <p>Fine grind. Stir for 10 seconds, wait 1 minute, press gently for 30
+      seconds. Clean, sweet, and the fastest way to taste a new roast.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="story" data-reveal>
+  <p class="num">04 · OUR STORY</p>
+  <h2>Four farms, one small roaster, no middlemen.</h2>
+  <p>North Loop Roast Co. started in 2020, when Ana and Jonas Berger bought a
+  second-hand 12-kilo roaster and put it in the back of a warehouse on
+  Washington Avenue. They had spent two years visiting coffee farms in
+  Ethiopia, Colombia and Kenya, and they came home with four relationships
+  they still buy from today — not contracts through an importer, but direct
+  agreements with the cooperatives themselves.</p>
+  <p>Every lot we buy is priced above the fair-trade floor, and the price we
+  pay is printed on the bag. The roastery is still twelve kilos at a time:
+  small enough that Ana tastes every batch, big enough to keep the shop
+  stocked. We roast on Tuesdays and Fridays, and the shop smells like it.</p>
+</section>
+
+<section class="section" id="visit" data-reveal>
+  <p class="num">05 · VISIT</p>
+  <h2>Come and taste before you buy.</h2>
+  <p>North Loop Roast Co., 315 Washington Avenue North, Minneapolis,
+  Minnesota 55401. The roastery counter is open for tastings on roast days —
+  Tuesday and Friday, 8 a.m. to 1 p.m. — and the shop is open every day.</p>
+  <table class="hours">
+    <caption>Opening hours</caption>
+    <thead>
+      <tr><th scope="col">Day</th><th scope="col">Hours</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Monday – Friday</td><td>7:00 a.m. – 4:00 p.m.</td></tr>
+      <tr><td>Saturday</td><td>8:00 a.m. – 3:00 p.m.</td></tr>
+      <tr><td>Sunday</td><td>8:00 a.m. – 1:00 p.m.</td></tr>
+    </tbody>
+  </table>
+  <p>Write to hello@northlooproast.example or call (612) 555-0162. Cafés
+  asking about wholesale 5 lb bags: email is fastest.</p>
+
+  <h3 class="faq-title">Questions, answered</h3>
+  <details>
+    <summary>How fresh is the coffee when it ships?</summary>
+    <p>We roast Tuesday and Friday and ship the same day. Your bag was roasted
+    no more than 4 days before it leaves us, and the roast date is on the label.</p>
+  </details>
+  <details>
+    <summary>Can I change my roast or pause my subscription?</summary>
+    <p>Yes. Change the roast, the plan or the frequency any time before the
+    roast day, and pause for as long as you like. There is no fee and no
+    minimum term.</p>
+  </details>
+  <details>
+    <summary>Do you grind the coffee?</summary>
+    <p>We ship whole bean by default, because it stays fresh longer. Tell us
+    your brewer at checkout and we will grind it for that method instead.</p>
+  </details>
+</section>
+</main>
+
+<footer>
+  <p>North Loop Roast Co. — a demo site built with the Roaster Landing Template by Loop &amp; Lumen.</p>
+  <p>Template price $49. Replace all text, prices and colours to make it yours.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
